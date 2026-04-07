@@ -1,0 +1,34 @@
+{
+  "agents": [
+    {
+      "aname": "Miyabi",
+      "img": "Agent_1.png",
+      "faction": "Section 6",
+      "deskription": "It’s Chief Hoshimi Miyabi from Hollow Special Operations Section 6! As the youngest Void Hunter in history, I wonder if Ms. Miyabi has any tips on how to get stronger that she'd like to share with everyone? As a warrior, only through continuous training can one achieve true mastery, regardless the type of training"
+    },
+    {
+      "aname": "Ye Shenguan",
+      "img": "Agent_2.png",
+      "faction": "Yunkui Summit",
+      "deskription": "I shall wield my blade and shatter every thread of fate. Ye Shunguang So, you're Shifu's new apprentice. Since senior Fufu is your most senior sister, that makes me your second senior sister. Among all our fellow disciples, you're the only one who calls me senior sister! If you need any help, I'll be more than happy to lend a hand!"
+    },
+    {
+      "aname": "Vivian",
+      "img": "Agent_3.png",
+      "faction": "Mockingbird",
+      "deskription": "Do not close the window, for the birds will bring love and carry away death. Vivian Robbers? Thieves? Call us whatever you want, for we do not bother with the opinions of worthless trash. My parasol shall only be shared with Lord Phaethon. I truly wish Lord Phaethon's gaze would linger only on me."
+    },
+    {
+      "aname": "Ceasar King",
+      "img": "Agent_4.png",
+      "faction": "Sons of Calydon",
+      "deskription": "Yes! It's the formidable leader of the Sons of Calydon, Caesar! She must have faced many difficulties as the leader of the Sons of Calydon to bring the gang to where it is today, right? Huh? Not at all! The Sons of Calydon of today is a testament to everyone's hard work!"
+    },
+    {
+      "aname": "Nekomata",
+      "img": "Agent_5.png",
+      "faction": "Cunning Hares",
+      "deskription": "The best mackerel is always the one you haven't eaten yet~ An extremely energetic girl whose mischievous side sees her play the occasional trick, though only occasionally~ Incredibly curious, with a real love for mackerel. Get to know her, and you'll find she's hiding something behind that cheerful exterior."
+    }
+  ]
+}
